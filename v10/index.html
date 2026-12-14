@@ -588,7 +588,7 @@
   .hl-col .pcs{justify-content:flex-start;margin-left:0}
 
   /* ceremonies */
-  .cer-wrap{display:grid;grid-template-columns:1fr 21cqw;gap:2.6cqw;width:100%;margin-top:1cqh;align-items:start}
+  .cer-wrap{display:grid;grid-template-columns:1fr 14.6cqw 20cqw;gap:2cqw;width:100%;margin-top:1cqh;align-items:start}
   .cer-lead{font-size:1.15cqw;line-height:1.45;color:#F4EEE3;opacity:.92;margin:0 0 1.2cqh;max-width:70ch}
   .cer-lead b{color:#ECD06E;font-weight:600}
   .cer-list{display:grid;grid-template-columns:1fr 1fr;gap:.8cqw}
@@ -597,15 +597,15 @@
   .cer-n{font-family:'Fraunces',Georgia,serif;font-size:1.45cqw;color:#F4EEE3;margin:.4cqh 0 .3cqh}
   .cer-t{font-size:.85cqw;line-height:1.4;color:#F4EEE3;opacity:.75}
   .cer-ph{font-size:.8cqw;font-weight:600;letter-spacing:.22em;text-transform:uppercase;color:#ECD06E;margin:1.8cqh 0 .9cqh;border-bottom:1px solid rgba(236,208,110,.4);padding-bottom:.6cqh}
-  .cer-past{display:flex;gap:1cqw;align-items:flex-start}.cer-past figure{margin:0}.cer-past img{height:12.5cqw;width:auto;display:block;border-radius:.5cqw;box-shadow:0 0 0 1px rgba(232,181,71,.4),0 10px 24px rgba(0,0,0,.45)}.cer-past figcaption{font-size:.68cqw;letter-spacing:.08em;white-space:nowrap;text-transform:uppercase;opacity:.75;margin-top:.6cqh;text-align:center}
+  .cer-past{display:flex;gap:1.6cqw;align-items:center}.cer-pt{font-size:1cqw;line-height:1.5;opacity:.82;max-width:38ch;margin:0}.cer-past figure{margin:0}.cer-past img{height:12.5cqw;width:auto;display:block;border-radius:.5cqw;box-shadow:0 0 0 1px rgba(232,181,71,.4),0 10px 24px rgba(0,0,0,.45)}.cer-past figcaption{font-size:.68cqw;letter-spacing:.08em;white-space:nowrap;text-transform:uppercase;opacity:.75;margin-top:.6cqh;text-align:center}
   @media (max-width:600px) and (orientation:portrait){.cer-past{flex-wrap:wrap;gap:10px}.cer-past img{height:150px}.cer-past figcaption{font-size:9px}.cer-ph{font-size:10px}}
-  .cer-f{margin:0}.cer-f img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:.8cqw;box-shadow:0 0 0 1px rgba(232,181,71,.4),0 18px 40px rgba(0,0,0,.5);display:block}
+  .cer-f{margin:0}.cer-ice{margin:0}.cer-ice img{width:100%;aspect-ratio:1080/1900;object-fit:cover;border-radius:.8cqw;box-shadow:0 0 0 1px rgba(232,181,71,.4),0 18px 40px rgba(0,0,0,.5);display:block}.cer-ice figcaption{font-size:.8cqw;letter-spacing:.12em;text-transform:uppercase;color:#7FC8C0;margin-top:1cqh;text-align:center;line-height:1.5}.cer-f img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:.8cqw;box-shadow:0 0 0 1px rgba(232,181,71,.4),0 18px 40px rgba(0,0,0,.5);display:block}
   .cer-f figcaption{font-size:.8cqw;letter-spacing:.12em;text-transform:uppercase;color:#7FC8C0;margin-top:1cqh;text-align:center;line-height:1.5}
   .past3{display:grid;grid-template-columns:repeat(3,1fr);gap:2.4cqw;width:84%;margin:2cqh auto 0}
   .past3 figure{margin:0}.past3 img{width:100%;aspect-ratio:1/1;object-fit:cover;border-radius:.8cqw;box-shadow:0 0 0 1px rgba(232,181,71,.4),0 18px 40px rgba(0,0,0,.5);display:block}
   .past3 figcaption{margin-top:1.2cqh;text-align:center}.past3 figcaption b{display:block;font-size:1.1cqw;letter-spacing:.16em;text-transform:uppercase;color:#ECD06E;font-weight:600}.past3 figcaption span{display:block;font-size:.9cqw;opacity:.75;margin-top:.4cqh}
   @media (max-width:600px) and (orientation:portrait){
-    .cer-wrap{grid-template-columns:1fr;gap:18px}.cer-lead{font-size:15px}.cer-list{grid-template-columns:1fr;gap:10px}
+    .cer-wrap{grid-template-columns:1fr;gap:18px}.cer-ice figcaption{font-size:10px}.cer-lead{font-size:15px}.cer-list{grid-template-columns:1fr;gap:10px}
     .cer-r{padding:12px 14px;border-radius:10px}.cer-d{font-size:10px}.cer-n{font-size:20px}.cer-t{font-size:13px}.cer-f figcaption{font-size:10px}
     .past3{grid-template-columns:1fr;gap:18px}.past3 figcaption b{font-size:13px}.past3 figcaption span{font-size:12px}
   }
@@ -747,13 +747,9 @@
           <div class="cer-r"><div class="cer-d" data-ek="ceremonies:x6">Sun 21 · Full Moon</div><div class="cer-n" data-ek="ceremonies:x7">Full Moon Cacao Ceremony</div><div class="cer-t" data-ek="ceremonies:x8">Cacao, song, and dance under the full moon on the river.</div></div>
           <div class="cer-r"><div class="cer-d" data-ek="ceremonies:x9">Mon 22 · World Water Day</div><div class="cer-n" data-ek="ceremonies:x10">World Water Day Ceremony</div><div class="cer-t" data-ek="ceremonies:x11">A water blessing for the Colorado River and every watershed our guests go home to, in sync with gatherings worldwide.</div></div>
         </div>
-        <div class="cer-ph" data-ek="past:0">Ceremonies we've held</div>
-        <div class="cer-past">
-          <figure><img src="../media/cer-past-iceland-v2.jpg" alt="The Eclipse Ceremony lineup, Iceland Eclipse 2026"/><figcaption data-ek="past:x0">Iceland Eclipse · 2026</figcaption></figure>
-          <figure><img src="../media/cer-past-texas-v2.jpg" alt="The Eclipse Ceremony lineup, Texas Eclipse 2024"/><figcaption data-ek="past:x2">Texas Eclipse · 2024</figcaption></figure>
-          <figure><img src="../media/cer-past-water-v2.jpg" alt="Live Music Meditation Ceremony lineup, The Spirit of Water 2025"/><figcaption data-ek="past:x4">Spirit of Water · 2025</figcaption></figure>
-        </div>
+        
       </div>
+      <figure class="cer-ice"><img src="../media/cer-past-iceland-v2.jpg" alt="The Eclipse Ceremony lineup, Iceland Eclipse 2026"/><figcaption data-ek="past:0">Past ceremony · Iceland Eclipse 2026</figcaption></figure>
       <figure class="cer-f"><img src="../media/cer-hooponopono-v2.jpg" alt="Ho'oponopono ceremony with Kumu Ramsay Taum"/><figcaption data-ek="ceremonies:3">Featured ceremony</figcaption></figure>
     </div>
     <div class="sec">06 · Ceremonies</div><div class="fd">Event Information</div>
