@@ -588,14 +588,17 @@
   .hl-col .pcs{justify-content:flex-start;margin-left:0}
 
   /* ceremonies */
-  .cer-wrap{display:grid;grid-template-columns:1fr 26cqw;gap:3cqw;width:100%;margin-top:2cqh;align-items:start}
-  .cer-lead{font-size:1.25cqw;line-height:1.5;color:#F4EEE3;opacity:.92;margin:0 0 2cqh;max-width:52ch}
+  .cer-wrap{display:grid;grid-template-columns:1fr 21cqw;gap:2.6cqw;width:100%;margin-top:1cqh;align-items:start}
+  .cer-lead{font-size:1.15cqw;line-height:1.45;color:#F4EEE3;opacity:.92;margin:0 0 1.2cqh;max-width:70ch}
   .cer-lead b{color:#ECD06E;font-weight:600}
-  .cer-list{display:grid;grid-template-columns:1fr 1fr;gap:1.2cqw}
-  .cer-r{border:1px solid rgba(232,181,71,.35);border-radius:.8cqw;padding:1.4cqh 1.2cqw;background:rgba(255,255,255,.03)}
+  .cer-list{display:grid;grid-template-columns:1fr 1fr;gap:.8cqw}
+  .cer-r{border:1px solid rgba(232,181,71,.35);border-radius:.8cqw;padding:1cqh 1cqw;background:rgba(255,255,255,.03)}
   .cer-d{font-size:.8cqw;font-weight:600;letter-spacing:.2em;text-transform:uppercase;color:#ECD06E}
-  .cer-n{font-family:'Fraunces',Georgia,serif;font-size:1.65cqw;color:#F4EEE3;margin:.6cqh 0 .5cqh}
-  .cer-t{font-size:.95cqw;line-height:1.45;color:#F4EEE3;opacity:.75}
+  .cer-n{font-family:'Fraunces',Georgia,serif;font-size:1.45cqw;color:#F4EEE3;margin:.4cqh 0 .3cqh}
+  .cer-t{font-size:.85cqw;line-height:1.4;color:#F4EEE3;opacity:.75}
+  .cer-ph{font-size:.8cqw;font-weight:600;letter-spacing:.22em;text-transform:uppercase;color:#ECD06E;margin:1.8cqh 0 .9cqh;border-bottom:1px solid rgba(236,208,110,.4);padding-bottom:.6cqh}
+  .cer-past{display:flex;gap:1cqw;align-items:flex-start}.cer-past figure{margin:0}.cer-past img{height:12.5cqw;width:auto;display:block;border-radius:.5cqw;box-shadow:0 0 0 1px rgba(232,181,71,.4),0 10px 24px rgba(0,0,0,.45)}.cer-past figcaption{font-size:.68cqw;letter-spacing:.08em;white-space:nowrap;text-transform:uppercase;opacity:.75;margin-top:.6cqh;text-align:center}
+  @media (max-width:600px) and (orientation:portrait){.cer-past{flex-wrap:wrap;gap:10px}.cer-past img{height:150px}.cer-past figcaption{font-size:9px}.cer-ph{font-size:10px}}
   .cer-f{margin:0}.cer-f img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:.8cqw;box-shadow:0 0 0 1px rgba(232,181,71,.4),0 18px 40px rgba(0,0,0,.5);display:block}
   .cer-f figcaption{font-size:.8cqw;letter-spacing:.12em;text-transform:uppercase;color:#7FC8C0;margin-top:1cqh;text-align:center;line-height:1.5}
   .past3{display:grid;grid-template-columns:repeat(3,1fr);gap:2.4cqw;width:84%;margin:2cqh auto 0}
@@ -734,35 +737,26 @@
     <div class="bg" style="background:radial-gradient(120% 90% at 50% 0%,#22405a 0%,#15212B 55%,#0a1015 100%)"></div>
     <div class="chip"><img class="chip-word" src="../media/coherence-lockup-gold-metallic.png" alt="Coherence"/></div>
     <div data-ek="ceremonies:0" class="st eyebrow">The Experiences</div>
-    <h2 data-ek="ceremonies:1" class="st" style="max-width:none;font-family:'Fraunces',Georgia,serif;font-style:italic;font-weight:400;font-size:4cqw">The Four Ceremonies</h2>
+    <h2 data-ek="ceremonies:1" class="st" style="max-width:none;font-family:'Fraunces',Georgia,serif;font-style:italic;font-weight:400;font-size:3.4cqw">The Four Ceremonies</h2>
     <div class="st cer-wrap">
       <div class="cer-l">
-        <p data-ek="ceremonies:2" class="cer-lead">Each ceremony is co-created live by <b>15+ ceremonial artists</b>: musicians, choirs, ritual performers, and wisdom keepers, held together in the Ceremony Garden.</p>
+        <p data-ek="ceremonies:2" class="cer-lead">Each ceremony is co-created live by <b>15+ ceremonial artists</b>: musicians, choirs, ritual performers, and wisdom keepers.</p>
         <div class="cer-list">
           <div class="cer-r"><div class="cer-d" data-ek="ceremonies:x0">Sat 20 · Spring Equinox</div><div class="cer-n" data-ek="ceremonies:x1">Equinox Orchestra Prayer</div><div class="cer-t" data-ek="ceremonies:x2">A live orchestra and prayer on the day of balance. The equinox lands at 3:25 PM, inside the ceremony.</div></div>
           <div class="cer-r"><div class="cer-d" data-ek="ceremonies:x3">Sun 21 · Afternoon</div><div class="cer-n" data-ek="ceremonies:x4">Waves of Illumination</div><div class="cer-t" data-ek="ceremonies:x5">What was met in the dark is brought into the light.</div></div>
           <div class="cer-r"><div class="cer-d" data-ek="ceremonies:x6">Sun 21 · Full Moon</div><div class="cer-n" data-ek="ceremonies:x7">Full Moon Ceremony &amp; Cacao</div><div class="cer-t" data-ek="ceremonies:x8">Cacao, song, and dance under the full moon on the river.</div></div>
           <div class="cer-r"><div class="cer-d" data-ek="ceremonies:x9">Mon 22 · World Water Day</div><div class="cer-n" data-ek="ceremonies:x10">Love Water</div><div class="cer-t" data-ek="ceremonies:x11">A water blessing for the Colorado River and every watershed our guests go home to, in sync with gatherings worldwide.</div></div>
         </div>
+        <div class="cer-ph" data-ek="past:0">Ceremonies we've held</div>
+        <div class="cer-past">
+          <figure><img src="../media/cer-past-iceland-v2.jpg" alt="The Eclipse Ceremony lineup, Iceland Eclipse 2026"/><figcaption data-ek="past:x0">Iceland Eclipse · 2026</figcaption></figure>
+          <figure><img src="../media/cer-past-texas-v2.jpg" alt="The Eclipse Ceremony lineup, Texas Eclipse 2024"/><figcaption data-ek="past:x2">Texas Eclipse · 2024</figcaption></figure>
+          <figure><img src="../media/cer-past-water-v2.jpg" alt="Live Music Meditation Ceremony lineup, The Spirit of Water 2025"/><figcaption data-ek="past:x4">Spirit of Water · 2025</figcaption></figure>
+        </div>
       </div>
-      <figure class="cer-f"><img src="../media/cer-hooponopono.jpg" alt="Ho'oponopono ceremony with Kumu Ramsay Taum and a choir of 15 women"/><figcaption data-ek="ceremonies:3">Featured · Ho‘oponopono with Kumu Ramsay Taum and a choir of 15 women</figcaption></figure>
+      <figure class="cer-f"><img src="../media/cer-hooponopono-v2.jpg" alt="Ho'oponopono ceremony with Kumu Ramsay Taum"/><figcaption data-ek="ceremonies:3">Featured · Ho‘oponopono with Kumu Ramsay Taum and a choir of 15 women</figcaption></figure>
     </div>
     <div class="sec">06 · Ceremonies</div><div class="fd">Event Information</div>
-  </section>
-
-  <!-- v10 · past ceremonies -->
-  <section class="slide photo" data-sid="past-ceremonies">
-    <div class="bg" style="background:radial-gradient(120% 90% at 50% 0%,#22405a 0%,#15212B 55%,#0a1015 100%)"></div>
-    <div class="chip"><img class="chip-word" src="../media/coherence-lockup-gold-metallic.png" alt="Coherence"/></div>
-    <div data-ek="past:0" class="st eyebrow">Ceremonies We've Held</div>
-    <h2 data-ek="past:1" class="st" style="max-width:none;font-family:'Fraunces',Georgia,serif;font-style:italic;font-weight:400;font-size:4cqw">15+ artists, one ceremony.</h2>
-    <p data-ek="past:2" class="st sub" style="margin-top:.4cqh">The same model, proven at eclipses and on World Water Day: many ceremonial artists co-creating one shared experience.</p>
-    <div class="st past3">
-      <figure><img src="../media/cer-past-iceland.jpg" alt="The Eclipse Ceremony, Iceland Eclipse 2026" style="object-position:50% 0%"/><figcaption><b data-ek="past:x0">Iceland Eclipse</b><span data-ek="past:x1">Aug 12, 2026 · Snæfellsnes</span></figcaption></figure>
-      <figure><img src="../media/cer-past-texas.jpg" alt="Global Meditation, Texas Eclipse 2024"/><figcaption><b data-ek="past:x2">Texas Eclipse</b><span data-ek="past:x3">Apr 8, 2024 · Global Meditation</span></figcaption></figure>
-      <figure><img src="../media/cer-past-water.jpg" alt="The Spirit of Water, World Water Day 2025"/><figcaption><b data-ek="past:x4">The Spirit of Water</b><span data-ek="past:x5">Mar 22, 2025 · World Water Day, Austin</span></figcaption></figure>
-    </div>
-    <div class="sec">07 · Past Ceremonies</div><div class="fd">Event Information</div>
   </section>
 
   <!-- v6 · ceremony team -->
@@ -789,7 +783,7 @@
       <div class="pc"><div class="card"><div class="ring"><div class="ph"><img src="../media/p2-natalia.jpg" alt="Natalia Richardson" loading="lazy"/></div></div><div data-ek="ceremony-team:x30" class="cn">Natalia Richardson</div></div><div data-ek="ceremony-team:x31" class="cr">Pollinator / Space Holder</div></div>
       <div class="pc"><div class="card"><div class="ring"><div class="ph"><img src="../media/p2-davidd.jpg" alt="David Daniel" loading="lazy"/></div></div><div data-ek="ceremony-team:x32" class="cn">David Daniel</div></div><div data-ek="ceremony-team:x33" class="cr">Drums / Build Team</div></div>
     </div>
-    <div class="sec">08 · Ceremony</div><div class="fd">Event Information</div>
+    <div class="sec">07 · Ceremony</div><div class="fd">Event Information</div>
   </section>
 
   <!-- v10 · experiences: morning dance parties -->
@@ -804,7 +798,7 @@
       <div class="xc"><img class="xi" src="../media/exp-basschurch.jpg" alt="Bass Church dance floor" style="object-position:50% 45%"/><div class="xd" data-ek="morning:x1">21<sup>st</sup> · Full Moon</div><img class="xl lg-bc" src="../media/logo-basschurch.png" alt="Bass Church"/></div>
       <div class="xc"><img class="xi" src="../media/exp-swahe.jpg" alt="Swahé DJing" style="object-position:50% 30%"/><div class="xd" data-ek="morning:x2">22<sup>nd</sup> · World Water Day</div><div class="xl xpair"><img src="../media/logo-swahe.png" alt="Swahé"/><span class="xx">×</span><img class="aed" src="../media/logo-aed.png" alt="Austin Ecstatic Dance"/></div></div>
     </div>
-    <div class="sec">09 · Morning</div><div class="fd">Event Information</div>
+    <div class="sec">08 · Morning</div><div class="fd">Event Information</div>
   </section>
 
   <!-- v10 · headliners -->
@@ -830,9 +824,11 @@
       </div><div class="hl-h hl-h2" data-ek="headliners:6">Wishlist · Not yet reached out</div><div class="pcs wrap inv" style="--cw:6.5cqw;--per:7;margin-top:1.2cqh">
         <div class="pc"><div class="card"><div class="ring"><div class="ph"><img src="../media/p4-serra.jpg" alt="Alex Serra" loading="lazy"/></div></div><div data-ek="headliners:x14" class="cn">Alex Serra</div></div><div data-ek="headliners:x15" class="cr">Music</div></div>
         <div class="pc"><div class="card"><div class="ring"><div class="ph"><img src="../media/p4-seba.jpg" alt="Chantress Seba" loading="lazy"/></div></div><div data-ek="headliners:x16" class="cn">Chantress Seba</div></div><div data-ek="headliners:x17" class="cr">Music</div></div>
+        <div class="pc"><div class="card"><div class="ring"><div class="ph"><img src="../media/p4-facesoul.jpg" alt="FACESOUL" loading="lazy"/></div></div><div data-ek="headliners:x22" class="cn">FACESOUL</div></div><div data-ek="headliners:x23" class="cr">Music</div></div>
+        <div class="pc"><div class="card"><div class="ring"><div class="ph"><img src="../media/p4-apechimba.jpg" alt="Ape Chimba" loading="lazy"/></div></div><div data-ek="headliners:x24" class="cn">Ape Chimba</div></div><div data-ek="headliners:x25" class="cr">Music</div></div>
       </div></div>
     </div>
-    <div class="sec">10 · Headliners</div><div class="fd">Event Information</div>
+    <div class="sec">09 · Headliners</div><div class="fd">Event Information</div>
   </section>
 
 
@@ -860,7 +856,7 @@
     <div data-ek="audience:22" class="st meets">The healers meet the builders. The meditators meet the funds. Everyone meets the people who will help them live well and build our highest timeline together.</div>
     </div>
     <div data-ek="audience:23" class="credit">Ceremony Garden at Iceland Eclipse 2026 · photo Allison Powers</div>
-    <div class="sec">11 · Audience</div><div class="fd">Event Information</div>
+    <div class="sec">10 · Audience</div><div class="fd">Event Information</div>
   </section>
 
   <!-- 06 · market whitespace -->
@@ -869,7 +865,7 @@
     <div data-ek="question:0" class="st eyebrow">The Question</div>
     <h2 data-ek="question:1" class="st" style="max-width:32ch">What will humans do when goods and services are nearly free?</h2>
     <p data-ek="question:2" class="st sub">AI is accelerating the evolution of society, and human culture will have to adapt. We believe it can be the best thing that ever happens to humanity, if we decide what it is for. <strong>More time with family. More creativity. Deeper human connection, more celebration, play, and time in nature.</strong> Coherence is where we predict what is coming and start building the places people will land.</p>
-    <div class="sec">12 · Market</div><div class="fd">Event Information</div>
+    <div class="sec">11 · Market</div><div class="fd">Event Information</div>
   </section>
 
   <!-- 07 · the land -->
@@ -891,7 +887,7 @@
       </ul>
     </div>
     <div data-ek="place:9" class="credit">Colorado River at Montopolis, Austin · photo Larry D. Moore, CC BY 4.0</div>
-    <div class="sec">13 · Place</div><div class="fd">Event Information</div>
+    <div class="sec">12 · Place</div><div class="fd">Event Information</div>
   </section>
 
   <!-- 08 · access -->
@@ -907,7 +903,7 @@
       </div>
       <figure class="st side"><img src="../media/austin-aerial-drone.jpg" alt="Downtown Austin and the Colorado River from above" style="object-position:22% 45%"/><figcaption data-ek="access:5">Downtown Austin and the Colorado River from above · photo Quintin Soloviev, CC BY 4.0</figcaption></figure>
     </div>
-    <div class="sec">14 · Access</div><div class="fd">Event Information</div>
+    <div class="sec">13 · Access</div><div class="fd">Event Information</div>
   </section>
 
   <!-- 14 · lineage -->
@@ -930,7 +926,7 @@
       <figure><img src="../media/ceremony-singer.jpg" alt="Singer at the mic at Iceland Eclipse 2026" loading="lazy" style="object-position:50% 35%" /></figure>
     </div>
     <div data-ek="lineage:10" class="credit">Ceremonies at Iceland Eclipse 2026</div>
-    <div class="sec">15 · Lineage</div><div class="fd">Event Information</div>
+    <div class="sec">14 · Lineage</div><div class="fd">Event Information</div>
   </section>
 
   <!-- v4 · the people: lineup + ceremony leads -->
@@ -953,7 +949,7 @@
       <div class="pc"><div class="card"><div class="ring"><div class="ph"><div class="mono">DR</div></div></div><div data-ek="lineup:x20" class="cn">Daniel Raphael</div></div><div data-ek="lineup:x21" class="cr">Activator</div></div>
       <div class="pc"><div class="card"><div class="ring"><div class="ph"><div class="mono">MW</div></div></div><div data-ek="lineup:x22" class="cn">Mikki Willis</div></div><div data-ek="lineup:x23" class="cr">Filmmaker</div></div>
     </div>
-    <div class="sec">16 · Lineup</div><div class="fd">Event Information</div>
+    <div class="sec">15 · Lineup</div><div class="fd">Event Information</div>
   </section>
 
   <!-- v6 · invited, not yet confirmed -->
