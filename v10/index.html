@@ -530,6 +530,40 @@
     .plogos img{max-height:44px!important;height:auto!important;max-width:75%}
     .plogos .wm{font-size:12px}
   }
+
+  /* experiences */
+  .exp3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.6cqw;width:100%;margin-top:2.6cqh;flex:1;min-height:0;max-height:52cqh}
+  .xc{position:relative;border-radius:1cqw;overflow:hidden;box-shadow:0 0 0 1px rgba(232,181,71,.35),0 16px 40px rgba(0,0,0,.45);display:flex;flex-direction:column;justify-content:flex-end;align-items:center;padding:2cqh 1.4cqw 3.2cqh}
+  .xc .xi{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+  .xc::after{content:'';position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,16,21,.6) 0%,rgba(10,16,21,0) 22%,rgba(10,16,21,.55) 65%,rgba(10,16,21,.92) 100%)}
+  .xc .xd,.xc .xl{position:relative;z-index:2}
+  .xc .xd{position:absolute;top:2cqh;left:1.4cqw;font-size:.95cqw;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:#ECD06E;text-shadow:0 1px 8px rgba(0,0,0,.6)}
+  .xc .xd sup{font-size:.7em;letter-spacing:0;text-transform:none}
+  .xc .xl{width:auto;max-width:82%;filter:drop-shadow(0 2px 10px rgba(0,0,0,.6))}
+  @media (max-width:600px) and (orientation:portrait){
+    .exp3{grid-template-columns:1fr;gap:14px;max-height:none}
+    .xc{height:260px;border-radius:12px;padding:16px}
+    .xc .xd{font-size:11px;top:14px;left:14px}
+    .xc .xl{max-height:52px;max-width:72%;height:auto!important}
+  }
+
+  /* headliners */
+  .hl3{display:grid;grid-template-columns:2fr 1fr;gap:1.6cqw;width:100%;margin-top:2.6cqh;flex:1;min-height:0;max-height:52cqh}
+  .hl-main{align-items:flex-start;padding:2cqh 2cqw 3.4cqh}
+  .hl-tag{position:relative;z-index:2;font-size:.85cqw;font-weight:600;letter-spacing:.24em;text-transform:uppercase;color:#0D151C;background:#ECD06E;border-radius:99px;padding:.45em 1.1em;margin-bottom:1.2cqh}
+  .hl-name{position:relative;z-index:2;font-family:'Fraunces',Georgia,serif;font-weight:500;font-size:5.6cqw;line-height:1;color:#F4EEE3;letter-spacing:.02em;text-shadow:0 4px 24px rgba(0,0,0,.6)}
+  .hl-side{display:grid;grid-template-rows:1fr 1fr;gap:1.6cqw}
+  .hl-tba{position:relative;border-radius:1cqw;border:1px dashed rgba(236,208,110,.45);background:rgba(255,255,255,.03);display:flex;align-items:center;justify-content:center}
+  .hl-tba .xd{position:absolute;top:2cqh;left:1.4cqw;font-size:.95cqw;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:#ECD06E}
+  .hl-tba .xd sup{font-size:.7em;letter-spacing:0;text-transform:none}
+  .hl-q{font-family:'Fraunces',Georgia,serif;font-style:italic;font-size:1.8cqw;color:var(--cream-dim);margin-top:2cqh}
+  @media (max-width:600px) and (orientation:portrait){
+    .hl3{grid-template-columns:1fr;max-height:none}
+    .hl-main{height:320px}
+    .hl-name{font-size:44px}.hl-tag{font-size:10px}
+    .hl-side{gap:12px}.hl-tba{height:110px;border-radius:12px}
+    .hl-tba .xd{font-size:11px;top:12px;left:14px}.hl-q{font-size:20px}
+  }
 </style>
 </head>
 <body>
@@ -613,7 +647,7 @@
     </div>
     <div class="st ds-rows">
       <div data-ek="days:x6" class="ds-h">Every day · March 20–22, 2027</div>
-      <div class="ds-r"><b data-ek="days:x7">11:00 AM</b><span data-ek="days:x8">Morning Dance Party</span><i class="ds-logos"><img src="../media/logo-daybreaker.svg" alt="Daybreaker" class="lg-db"/><em data-ek="days:x9" class="wm">Bass Church</em><em data-ek="days:x10" class="wm">SWAH&Eacute;</em></i></div>
+      <div class="ds-r"><b data-ek="days:x7">11:00 AM</b><span data-ek="days:x8">Morning Dance Party</span></div>
       <div class="ds-r"><b data-ek="days:x11">1:00 PM</b><span data-ek="days:x12">Keynote <span class="amp">&amp;</span> Panel on the day's theme</span></div>
       <div class="ds-r"><b data-ek="days:x13">3:30 PM</b><span data-ek="days:x14">Live Music Meditation Ceremony</span></div>
       <div class="ds-r"><b data-ek="days:x15">7:00 PM</b><span data-ek="days:x16">Headliner Dance Celebrations</span></div>
@@ -673,6 +707,40 @@
     <div class="sec">06 · Ceremony</div><div class="fd">Event Information</div>
   </section>
 
+  <!-- v10 · experiences: morning dance parties -->
+  <section class="slide photo" data-sid="morning">
+    <div class="bg" style="background:radial-gradient(120% 90% at 50% 0%,#22405a 0%,#15212B 55%,#0a1015 100%)"></div>
+    <div class="chip"><img class="chip-word" src="../media/coherence-lockup-gold-metallic.png" alt="Coherence"/></div>
+    <div data-ek="morning:0" class="st eyebrow">The Experiences</div>
+    <h2 data-ek="morning:1" class="st" style="max-width:none;font-family:'Fraunces',Georgia,serif;font-style:italic;font-weight:400;font-size:4cqw">Morning Dance Parties</h2>
+    <p data-ek="morning:2" class="st sub" style="margin-top:.4cqh">11:00 AM every morning, hosted by a different crew each day.</p>
+    <div class="st exp3">
+      <div class="xc"><img class="xi" src="../media/exp-daybreaker.jpg" alt="Daybreaker morning dance party" style="object-position:50% 70%"/><div class="xd" data-ek="morning:x0">20<sup>th</sup> · Spring Equinox</div><img class="xl" src="../media/logo-daybreaker.svg" alt="Daybreaker" style="height:1.5cqw"/></div>
+      <div class="xc"><img class="xi" src="../media/exp-basschurch.jpg" alt="Bass Church dance floor" style="object-position:50% 45%"/><div class="xd" data-ek="morning:x1">21<sup>st</sup> · Full Moon</div><img class="xl" src="../media/logo-basschurch.png" alt="Bass Church" style="height:3.4cqw"/></div>
+      <div class="xc"><img class="xi" src="../media/exp-swahe.jpg" alt="Swahé DJing" style="object-position:50% 30%"/><div class="xd" data-ek="morning:x2">22<sup>nd</sup> · World Water Day</div><img class="xl" src="../media/logo-swahe.png" alt="Swahé" style="height:4.4cqw"/></div>
+    </div>
+    <div class="sec">07 · Morning</div><div class="fd">Event Information</div>
+  </section>
+
+  <!-- v10 · experiences: headliners -->
+  <section class="slide photo" data-sid="headliners">
+    <div class="bg" style="background:radial-gradient(120% 90% at 50% 0%,#22405a 0%,#15212B 55%,#0a1015 100%)"></div>
+    <div class="chip"><img class="chip-word" src="../media/coherence-lockup-gold-metallic.png" alt="Coherence"/></div>
+    <div data-ek="headliners:0" class="st eyebrow">The Experiences</div>
+    <h2 data-ek="headliners:1" class="st" style="max-width:none;font-family:'Fraunces',Georgia,serif;font-style:italic;font-weight:400;font-size:4cqw">Headliners</h2>
+    <p data-ek="headliners:2" class="st sub" style="margin-top:.4cqh">7:00 PM every night. Dance celebrations on the river.</p>
+    <div class="st hl3">
+      <div class="xc hl-main"><img class="xi" src="../media/p-aware.jpg" alt="AWARË performing live for a seated crowd at Iceland Eclipse" style="object-position:50% 40%"/><div class="xd" data-ek="headliners:x0">22<sup>nd</sup> · World Water Day</div><div class="hl-tag" data-ek="headliners:x1">Confirmed</div><div class="hl-name" data-ek="headliners:x2">AWARË</div></div>
+      <div class="hl-side">
+        <div class="hl-tba"><div class="xd" data-ek="headliners:x3">20<sup>th</sup> · Spring Equinox</div><div class="hl-q" data-ek="headliners:x4">To be announced</div></div>
+        <div class="hl-tba"><div class="xd" data-ek="headliners:x5">21<sup>st</sup> · Full Moon</div><div class="hl-q" data-ek="headliners:x6">To be announced</div></div>
+      </div>
+    </div>
+    <div class="sec">08 · Headliners</div><div class="fd">Event Information</div>
+  </section>
+
+
+
   <!-- 05 · who converges -->
   <section class="slide photo" data-sid="audience">
     <div class="bg" style="background-image:url('../media/ceremony-garden-blessing.jpg');background-position:center"></div>
@@ -694,7 +762,7 @@
     <div data-ek="audience:22" class="st meets">The healers meet the builders. The meditators meet the funds. Everyone meets the people who will help them live well and build our highest timeline together.</div>
     </div>
     <div data-ek="audience:23" class="credit">Ceremony Garden at Iceland Eclipse 2026 · photo Allison Powers</div>
-    <div class="sec">07 · Audience</div><div class="fd">Event Information</div>
+    <div class="sec">09 · Audience</div><div class="fd">Event Information</div>
   </section>
 
   <!-- 06 · market whitespace -->
@@ -709,7 +777,7 @@
       <div><h3 data-ek="question:7">Three worlds, one place</h3><p data-ek="question:8">Ceremony and consciousness, AI and technology, music and celebration. Austin is known for each one on its own, never for all three together.</p></div>
     </div>
     <div data-ek="question:9" class="credit src" style="color:var(--ink-dim)">Sources: Crunchbase · Global Wellness Institute</div>
-    <div class="sec">08 · Market</div><div class="fd">Event Information</div>
+    <div class="sec">10 · Market</div><div class="fd">Event Information</div>
   </section>
 
   <!-- 07 · the land -->
@@ -731,7 +799,7 @@
       </ul>
     </div>
     <div data-ek="place:9" class="credit">Colorado River at Montopolis, Austin · photo Larry D. Moore, CC BY 4.0</div>
-    <div class="sec">09 · Place</div><div class="fd">Event Information</div>
+    <div class="sec">11 · Place</div><div class="fd">Event Information</div>
   </section>
 
   <!-- 08 · access -->
@@ -747,7 +815,7 @@
       </div>
       <figure class="st side"><img src="../media/austin-aerial-drone.jpg" alt="Downtown Austin and the Colorado River from above" style="object-position:22% 45%"/><figcaption data-ek="access:5">Downtown Austin and the Colorado River from above · photo Quintin Soloviev, CC BY 4.0</figcaption></figure>
     </div>
-    <div class="sec">10 · Access</div><div class="fd">Event Information</div>
+    <div class="sec">12 · Access</div><div class="fd">Event Information</div>
   </section>
 
   <!-- 14 · lineage -->
@@ -770,7 +838,7 @@
       <figure><img src="../media/ceremony-singer.jpg" alt="Singer at the mic at Iceland Eclipse 2026" loading="lazy" style="object-position:50% 35%" /></figure>
     </div>
     <div data-ek="lineage:10" class="credit">Ceremonies at Iceland Eclipse 2026</div>
-    <div class="sec">11 · Lineage</div><div class="fd">Event Information</div>
+    <div class="sec">13 · Lineage</div><div class="fd">Event Information</div>
   </section>
 
   <!-- v4 · the people: lineup + ceremony leads -->
@@ -793,7 +861,7 @@
       <div class="pc"><div class="card"><div class="ring"><div class="ph"><div class="mono">DR</div></div></div><div data-ek="lineup:x20" class="cn">Daniel Raphael</div></div><div data-ek="lineup:x21" class="cr">Activator</div></div>
       <div class="pc"><div class="card"><div class="ring"><div class="ph"><div class="mono">MW</div></div></div><div data-ek="lineup:x22" class="cn">Mikki Willis</div></div><div data-ek="lineup:x23" class="cr">Filmmaker</div></div>
     </div>
-    <div class="sec">12 · Lineup</div><div class="fd">Event Information</div>
+    <div class="sec">14 · Lineup</div><div class="fd">Event Information</div>
   </section>
 
   <!-- v6 · invited, not yet confirmed -->
@@ -819,7 +887,7 @@
       <div class="pc"><div class="card"><div class="ring"><div class="ph"><img src="../media/p-chervin.jpg" alt="Chervin Jafarieh" loading="lazy"/></div></div><div data-ek="invited:x16" class="cn">Chervin Jafarieh</div></div><div data-ek="invited:x17" class="cr">Speaker</div></div>
       <div class="pc"><div class="card"><div class="ring"><div class="ph"><div class="mono">DO</div></div></div><div data-ek="invited:x18" class="cn">David Osborn</div></div><div data-ek="invited:x19" class="cr">Speaker</div></div>
     </div>
-    <div class="sec">13 · Invited</div><div class="fd">Event Information</div>
+    <div class="sec">15 · Invited</div><div class="fd">Event Information</div>
   </section>
 
   <!-- v4 · partners -->
@@ -839,7 +907,7 @@
       <div><img src="../media/logo-hope.svg" alt="HOPE Outdoor Gallery" style="height:2.6cqw"/></div>
       <div><img src="../media/logo-do512.png" alt="Do512" style="height:3.6cqw"/></div>
     </div>
-    <div class="sec">14 · Partners</div><div class="fd">Event Information</div>
+    <div class="sec">16 · Partners</div><div class="fd">Event Information</div>
   </section>
 
   <!-- 16 · close -->
