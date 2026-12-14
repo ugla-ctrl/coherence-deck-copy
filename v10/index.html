@@ -439,7 +439,7 @@
   /* ---- v7: daily schedule, matching the IG carousel ---- */
   .ds-days{display:grid;grid-template-columns:repeat(3,1fr);gap:2.2cqw;margin-top:2cqh}
   .ds-days>div{border-top:1px solid rgba(236,208,110,.45);padding-top:1.4cqh}
-  .ds-days .dt{font-size:.9cqw;font-weight:600;letter-spacing:.22em;text-transform:uppercase;color:#ECD06E}
+  .ds-days .dt{font-size:1.45cqw;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:#ECD06E}
   .ds-days .dt sup{font-size:.7em;letter-spacing:0;text-transform:none}
   .ds-days .th{font-family:'Fraunces',Georgia,serif;font-weight:500;font-size:1.9cqw;line-height:1.15;margin-top:.8cqh;color:#F4EEE3}
   .ds-days .tg{font-family:'Fraunces',Georgia,serif;font-style:italic;font-size:1.15cqw;line-height:1.4;margin-top:.7cqh;color:var(--cream-dim)}
@@ -452,7 +452,7 @@
   .ds-r.all span{font-weight:400;font-size:1.8cqw}
   @media (max-width:600px) and (orientation:portrait){
     .ds-days{grid-template-columns:1fr;gap:16px}
-    .ds-days .dt{font-size:11px}.ds-days .th{font-size:21px}.ds-days .tg{font-size:15px}
+    .ds-days .dt{font-size:15px}.ds-days .th{font-size:21px}.ds-days .tg{font-size:15px}
     .ds-h{font-size:11px}.ds-r{gap:14px;padding:10px 0}.ds-r b{width:76px;font-size:12px}.ds-r span{font-size:18px}.ds-r.all span{font-size:16px}
   }
   /* ---- email gate: styled after coherencegathering.com ---- */
@@ -524,7 +524,7 @@
   .plogos .wm small{display:block;font-size:.62em;letter-spacing:.24em;opacity:.75;margin-top:.3em}
   @media (max-width:600px) and (orientation:portrait){
     .ds-logos{width:100%;margin-left:90px;gap:14px;margin-top:6px}.ds-logos .lg-db{height:10px}.ds-logos .wm{font-size:10px}
-    .ds-r{flex-wrap:wrap}
+    .ds-r:has(.ds-logos){flex-wrap:wrap}.ds-logos .wm{white-space:nowrap}
     .plogos{grid-template-columns:1fr 1fr;gap:10px;width:100%}
     .plogos>div{height:76px;border-radius:10px}
     .plogos img{max-height:44px!important;height:auto!important;max-width:75%}
