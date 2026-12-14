@@ -564,6 +564,17 @@
     .hl-side{gap:12px}.hl-tba{height:110px;border-radius:12px}
     .hl-tba .xd{font-size:11px;top:12px;left:14px}.hl-q{font-size:20px}
   }
+
+  /* headliners */
+  .hl-wrap{display:grid;grid-template-columns:auto 1fr;gap:3cqw;width:100%;margin-top:2.4cqh;align-items:start}
+  .hl-col{display:flex;flex-direction:column;align-items:flex-start}
+  .hl-col .pcs{justify-content:flex-start;margin-left:0}
+  .hl-h{font-size:.95cqw;font-weight:600;letter-spacing:.22em;text-transform:uppercase;color:#ECD06E;border-bottom:1px solid rgba(236,208,110,.4);padding-bottom:.8cqh;width:100%}
+  @media (max-width:600px) and (orientation:portrait){
+    .hl-wrap{grid-template-columns:1fr;gap:22px}
+    .hl-h{font-size:11px}
+    .hl-col .pcs{justify-content:center;width:100%}
+  }
 </style>
 </head>
 <body>
@@ -722,6 +733,32 @@
     <div class="sec">07 · Morning</div><div class="fd">Event Information</div>
   </section>
 
+  <!-- v10 · headliners -->
+  <section class="slide photo" data-sid="headliners">
+    <div class="bg" style="background:radial-gradient(120% 90% at 50% 0%,#22405a 0%,#15212B 55%,#0a1015 100%)"></div>
+    <div class="chip"><img class="chip-word" src="../media/coherence-lockup-gold-metallic.png" alt="Coherence"/></div>
+    <div data-ek="headliners:0" class="st eyebrow">The Experiences</div>
+    <h2 data-ek="headliners:1" class="st" style="max-width:none;font-family:'Fraunces',Georgia,serif;font-style:italic;font-weight:400;font-size:4cqw">Headliners</h2>
+    <p data-ek="headliners:2" class="st sub" style="margin-top:.4cqh">7:00 PM every night in the amphitheater on the river.</p>
+    <div class="st hl-wrap">
+      <div class="hl-col"><div class="hl-h" data-ek="headliners:3">Confirmed</div><div class="pcs" style="--cw:11.5cqw;margin-top:1.2cqh">
+              <div class="pc"><div class="card"><div class="ring"><div class="ph"><img src="../media/p-aware.jpg" alt="AWARË" loading="lazy" style="object-position:38% 50%"/></div></div><div data-ek="headliners:x0" class="cn">AWARË</div></div><div data-ek="headliners:x1" class="cr">World Water Day · Sunset</div></div>
+        <div class="pc"><div class="card"><div class="ring"><div class="ph"><img src="../media/p3-ruby.jpg" alt="Ruby Chase" loading="lazy"/></div></div><div data-ek="headliners:x2" class="cn">Ruby Chase</div></div><div data-ek="headliners:x3" class="cr">Ceremonial Artist</div></div>
+      </div></div>
+      <div class="hl-col"><div class="hl-h" data-ek="headliners:4">Invited · In conversation</div><div class="pcs wrap inv" style="--cw:7.6cqw;--per:4;margin-top:1.2cqh">
+              <div class="pc"><div class="card"><div class="ring"><div class="ph"><img src="../media/p2-yaima.jpg" alt="Yaima" loading="lazy"/></div></div><div data-ek="headliners:x4" class="cn">Yaima</div></div><div data-ek="headliners:x5" class="cr">Music</div></div>
+        <div class="pc"><div class="card"><div class="ring"><div class="ph"><img src="../media/p-porangui.jpg" alt="Poranguí" loading="lazy"/></div></div><div data-ek="headliners:x6" class="cn">Poranguí</div></div><div data-ek="headliners:x7" class="cr">Music</div></div>
+        <div class="pc"><div class="card"><div class="ring"><div class="ph"><img src="../media/p-deya.jpg" alt="Deya Dova" loading="lazy"/></div></div><div data-ek="headliners:x8" class="cn">Deya Dova</div></div><div data-ek="headliners:x9" class="cr">Music</div></div>
+        <div class="pc"><div class="card"><div class="ring"><div class="ph"><img src="../media/p-ayla.jpg" alt="Ayla Nereo" loading="lazy"/></div></div><div data-ek="headliners:x10" class="cn">Ayla Nereo</div></div><div data-ek="headliners:x11" class="cr">Music</div></div>
+        <div class="pc"><div class="card"><div class="ring"><div class="ph"><div class="mono">HX</div></div></div><div data-ek="headliners:x12" class="cn">The Human Experience</div></div><div data-ek="headliners:x13" class="cr">Music</div></div>
+        <div class="pc"><div class="card"><div class="ring"><div class="ph"><div class="mono">AS</div></div></div><div data-ek="headliners:x14" class="cn">Alex Serra</div></div><div data-ek="headliners:x15" class="cr">Music</div></div>
+        <div class="pc"><div class="card"><div class="ring"><div class="ph"><img src="../media/p2-seba.jpg" alt="Chantress Seba" loading="lazy"/></div></div><div data-ek="headliners:x16" class="cn">Chantress Seba</div></div><div data-ek="headliners:x17" class="cr">Music</div></div>
+      </div></div>
+    </div>
+    <div class="sec">08 · Headliners</div><div class="fd">Event Information</div>
+  </section>
+
+
   <!-- v10 · experiences: headliners -->
   <section class="slide photo" data-sid="headliners">
     <div class="bg" style="background:radial-gradient(120% 90% at 50% 0%,#22405a 0%,#15212B 55%,#0a1015 100%)"></div>
@@ -736,7 +773,7 @@
         <div class="hl-tba"><div class="xd" data-ek="headliners:x5">21<sup>st</sup> · Full Moon</div><div class="hl-q" data-ek="headliners:x6">To be announced</div></div>
       </div>
     </div>
-    <div class="sec">08 · Headliners</div><div class="fd">Event Information</div>
+    <div class="sec">09 · Headliners</div><div class="fd">Event Information</div>
   </section>
 
 
@@ -762,7 +799,7 @@
     <div data-ek="audience:22" class="st meets">The healers meet the builders. The meditators meet the funds. Everyone meets the people who will help them live well and build our highest timeline together.</div>
     </div>
     <div data-ek="audience:23" class="credit">Ceremony Garden at Iceland Eclipse 2026 · photo Allison Powers</div>
-    <div class="sec">09 · Audience</div><div class="fd">Event Information</div>
+    <div class="sec">10 · Audience</div><div class="fd">Event Information</div>
   </section>
 
   <!-- 06 · market whitespace -->
@@ -771,13 +808,7 @@
     <div data-ek="question:0" class="st eyebrow">The Question</div>
     <h2 data-ek="question:1" class="st" style="max-width:32ch">What will humans do when goods and services are nearly free?</h2>
     <p data-ek="question:2" class="st sub">AI is accelerating the evolution of society, and human culture will have to adapt. We believe it can be the best thing that ever happens to humanity, if we decide what it is for. <strong>More time with family. More creativity. Deeper human connection, more celebration, play, and time in nature.</strong> Coherence is where we predict what is coming and start building the places people will land.</p>
-    <div class="st whynow">
-      <div><h3 data-ek="question:3">New money, seeking meaning</h3><p data-ek="question:4">Austin startups raised a record <strong>$7.19B</strong> in 2025, led by AI. The people building the post-AI economy live here, and they are looking for more than things.</p></div>
-      <div><h3 data-ek="question:5">Spending shifts to wellbeing</h3><p data-ek="question:6">The global wellness economy grew <strong>7.9%</strong> in 2024, and wellness travel is outpacing travel overall. Gatherings that combine the two are where it lands.</p></div>
-      <div><h3 data-ek="question:7">Three worlds, one place</h3><p data-ek="question:8">Ceremony and consciousness, AI and technology, music and celebration. Austin is known for each one on its own, never for all three together.</p></div>
-    </div>
-    <div data-ek="question:9" class="credit src" style="color:var(--ink-dim)">Sources: Crunchbase · Global Wellness Institute</div>
-    <div class="sec">10 · Market</div><div class="fd">Event Information</div>
+    <div class="sec">11 · Market</div><div class="fd">Event Information</div>
   </section>
 
   <!-- 07 · the land -->
@@ -799,7 +830,7 @@
       </ul>
     </div>
     <div data-ek="place:9" class="credit">Colorado River at Montopolis, Austin · photo Larry D. Moore, CC BY 4.0</div>
-    <div class="sec">11 · Place</div><div class="fd">Event Information</div>
+    <div class="sec">12 · Place</div><div class="fd">Event Information</div>
   </section>
 
   <!-- 08 · access -->
@@ -815,7 +846,7 @@
       </div>
       <figure class="st side"><img src="../media/austin-aerial-drone.jpg" alt="Downtown Austin and the Colorado River from above" style="object-position:22% 45%"/><figcaption data-ek="access:5">Downtown Austin and the Colorado River from above · photo Quintin Soloviev, CC BY 4.0</figcaption></figure>
     </div>
-    <div class="sec">12 · Access</div><div class="fd">Event Information</div>
+    <div class="sec">13 · Access</div><div class="fd">Event Information</div>
   </section>
 
   <!-- 14 · lineage -->
@@ -838,7 +869,7 @@
       <figure><img src="../media/ceremony-singer.jpg" alt="Singer at the mic at Iceland Eclipse 2026" loading="lazy" style="object-position:50% 35%" /></figure>
     </div>
     <div data-ek="lineage:10" class="credit">Ceremonies at Iceland Eclipse 2026</div>
-    <div class="sec">13 · Lineage</div><div class="fd">Event Information</div>
+    <div class="sec">14 · Lineage</div><div class="fd">Event Information</div>
   </section>
 
   <!-- v4 · the people: lineup + ceremony leads -->
@@ -861,7 +892,7 @@
       <div class="pc"><div class="card"><div class="ring"><div class="ph"><div class="mono">DR</div></div></div><div data-ek="lineup:x20" class="cn">Daniel Raphael</div></div><div data-ek="lineup:x21" class="cr">Activator</div></div>
       <div class="pc"><div class="card"><div class="ring"><div class="ph"><div class="mono">MW</div></div></div><div data-ek="lineup:x22" class="cn">Mikki Willis</div></div><div data-ek="lineup:x23" class="cr">Filmmaker</div></div>
     </div>
-    <div class="sec">14 · Lineup</div><div class="fd">Event Information</div>
+    <div class="sec">15 · Lineup</div><div class="fd">Event Information</div>
   </section>
 
   <!-- v6 · invited, not yet confirmed -->
@@ -887,7 +918,7 @@
       <div class="pc"><div class="card"><div class="ring"><div class="ph"><img src="../media/p-chervin.jpg" alt="Chervin Jafarieh" loading="lazy"/></div></div><div data-ek="invited:x16" class="cn">Chervin Jafarieh</div></div><div data-ek="invited:x17" class="cr">Speaker</div></div>
       <div class="pc"><div class="card"><div class="ring"><div class="ph"><div class="mono">DO</div></div></div><div data-ek="invited:x18" class="cn">David Osborn</div></div><div data-ek="invited:x19" class="cr">Speaker</div></div>
     </div>
-    <div class="sec">15 · Invited</div><div class="fd">Event Information</div>
+    <div class="sec">16 · Invited</div><div class="fd">Event Information</div>
   </section>
 
   <!-- v4 · partners -->
@@ -907,7 +938,7 @@
       <div><img src="../media/logo-hope.svg" alt="HOPE Outdoor Gallery" style="height:2.6cqw"/></div>
       <div><img src="../media/logo-do512.png" alt="Do512" style="height:3.6cqw"/></div>
     </div>
-    <div class="sec">16 · Partners</div><div class="fd">Event Information</div>
+    <div class="sec">17 · Partners</div><div class="fd">Event Information</div>
   </section>
 
   <!-- 16 · close -->
