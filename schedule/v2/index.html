@@ -12,7 +12,7 @@
 <style>
 /* Layout: a whiteboard-style grid. Time down the left, one column per day, every cell = what, who, where. */
 :root{--cream:#fbf4e8;--ivory:#fffaf1;--ink:#2b1c12;--ink-dim:#5e4a3a;--line:rgba(43,28,18,.16);--rule:rgba(43,28,18,.55);
- --copper:#c07a44;--copper-deep:#9a5b2e;--who:#2f4f8a;--amph:#3f7a8a;--cer:#b8683a;--grove:#6e8a5a;--anchor:#7a6a9a;
+ --copper:#c07a44;--copper-deep:#9a5b2e;--who:#2f4f8a;--amph:#3f7a8a;--cer:#b8683a;--grove:#6e8a5a;--hope:#a8458a;--well:#c29a2e;--anchor:#7a6a9a;
  --serif:'Fraunces',Georgia,serif;--sans:'Work Sans','Helvetica Neue',Arial,sans-serif}
 *{box-sizing:border-box;margin:0;padding:0}
 html{padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
@@ -44,6 +44,11 @@ h1 small{display:block;font-size:.34em;letter-spacing:.5em;margin-top:.4em}
 .hd .an span{font-size:.66rem;letter-spacing:.1em;text-transform:uppercase;color:var(--anchor);border:1px solid var(--anchor);border-radius:99px;padding:2px 8px}
 .tm{padding:12px 10px 10px 4px;font-weight:600;font-size:.92rem;font-variant-numeric:tabular-nums;border-top:2px solid var(--rule);text-align:right;white-space:nowrap}
 .tm small{display:block;font-weight:400;color:var(--ink-dim);font-size:.74rem}
+body.edit .tm [data-slot]{border-radius:4px;padding:1px 4px;margin:-1px -4px;cursor:text;display:inline-block;border:1px dashed var(--copper)}
+body.edit .tm [data-slot]:hover{background:rgba(192,122,68,.12)}
+body.edit .tm [data-slot]:focus{outline:2px solid var(--copper);background:#fff;border-style:solid}
+.tm .tmh{display:none;font-weight:400;font-size:.62rem;letter-spacing:.06em;color:var(--ink-dim);margin-top:3px;white-space:normal}
+body.edit .tm .tmh{display:block}
 .cell{border-top:2px solid var(--rule);border-left:2px solid var(--ink);padding:10px 14px 8px;display:flex;flex-direction:column;gap:8px;min-height:74px;min-width:0}
 .ev{display:flex;flex-direction:column;flex:1;min-width:0}
 .ev + .ev{border-top:1px dashed var(--line);padding-top:8px}
@@ -53,7 +58,7 @@ h1 small{display:block;font-size:.34em;letter-spacing:.5em;margin-top:.4em}
 .ev .tbd{color:var(--ink-dim);opacity:.6;font-style:italic}
 .ev .v{margin-top:auto;padding-top:6px;align-self:flex-end;font-size:.64rem;letter-spacing:.14em;text-transform:uppercase;font-weight:600}
 .v.custom{color:var(--anchor)}
-.v.amph{color:var(--amph)}.v.cer{color:var(--cer)}.v.grove{color:var(--grove)}.v.none{color:var(--ink-dim);opacity:.6}
+.v.amph{color:var(--amph)}.v.cer{color:var(--cer)}.v.grove{color:var(--grove)}.v.hope{color:var(--hope)}.v.well{color:var(--well)}.v.none{color:var(--ink-dim);opacity:.6}
 .ev.prop .t::after{content:'proposed';margin-left:8px;font-size:.6rem;letter-spacing:.14em;color:var(--copper-deep);border:1px dashed var(--copper);border-radius:99px;padding:1px 6px;vertical-align:2px;font-family:var(--sans);text-transform:uppercase;font-weight:500}
 .ev.music.prop .t::after{display:none}
 .allday{grid-column:1/-1;border-top:3px solid var(--ink);padding:12px 14px;font-size:.84rem;color:var(--ink-dim);line-height:1.5}
@@ -71,10 +76,10 @@ body.edit .ev .tt{display:block}
 .ev .ctl{display:none;gap:6px;flex-wrap:wrap;margin-top:6px}
 body.edit .ev .ctl{display:flex}
 .ctl select,.ctl input{font:inherit;font-size:.66rem;letter-spacing:.08em;text-transform:uppercase;font-weight:600;border:1px solid var(--line);background:#fff;color:var(--ink);border-radius:99px;padding:2px 6px;max-width:100%}
-.ctl select.amph{color:var(--amph);border-color:var(--amph)}.ctl select.cer{color:var(--cer);border-color:var(--cer)}.ctl select.grove{color:var(--grove);border-color:var(--grove)}.ctl select.custom{color:var(--anchor);border-color:var(--anchor)}
+.ctl select.amph{color:var(--amph);border-color:var(--amph)}.ctl select.cer{color:var(--cer);border-color:var(--cer)}.ctl select.grove{color:var(--grove);border-color:var(--grove)}.ctl select.hope{color:var(--hope);border-color:var(--hope)}.ctl select.well{color:var(--well);border-color:var(--well)}.ctl select.custom{color:var(--anchor);border-color:var(--anchor)}
 .ctl input{text-transform:none;letter-spacing:0;border-color:var(--copper);min-width:9em}
 .ctl button{font:inherit;font-size:.62rem;letter-spacing:.12em;text-transform:uppercase;font-weight:600;border:1px solid var(--line);background:transparent;color:var(--ink-dim);border-radius:99px;padding:2px 8px;cursor:pointer}
-.ctl button.amph{color:var(--amph);border-color:var(--amph)}.ctl button.cer{color:var(--cer);border-color:var(--cer)}.ctl button.grove{color:var(--grove);border-color:var(--grove)}
+.ctl button.amph{color:var(--amph);border-color:var(--amph)}.ctl button.cer{color:var(--cer);border-color:var(--cer)}.ctl button.grove{color:var(--grove);border-color:var(--grove)}.ctl button.hope{color:var(--hope);border-color:var(--hope)}.ctl button.well{color:var(--well);border-color:var(--well)}
 .ctl button.prop{border-style:dashed;color:var(--copper-deep);border-color:var(--copper)}
 .ctl button.hid{opacity:.6}
 body.edit .ev .v{display:none}
@@ -113,8 +118,8 @@ body.edit .ev.prop .t::after{display:none}
   <h1>COHERENCE<small>SCHEDULE</small></h1>
   <div class="meta"><span>All times Central.</span><span id="updated"></span><a href="../">List view →</a></div>
   <div class="meta"><button class="btn" id="editToggle" style="display:none">Edit schedule</button><span class="savest" id="savest"></span></div>
-  <div class="hint">Click any title, artist or time to change it, then press Enter or click away to save. Click the venue or status chip to cycle it. Use + Add to put something new in a time slot (change its time to make a new row). Everything saves straight into the master Google Sheet.</div>
-  <div class="legend"><span><i style="background:var(--amph)"></i>Amphitheater</span><span><i style="background:var(--cer)"></i>Ceremony Garden</span><span><i style="background:var(--grove)"></i>The Grove</span></div>
+  <div class="hint">Click any title, artist or time to change it, then press Enter or click away to save. Click a time in the left column to move that whole row (every item starting then, on all three days) to a new time; their end times shift by the same amount. Click the venue or status chip to cycle it. Use + Add to put something new in a time slot (change its time to make a new row). Everything saves straight into the master Google Sheet.</div>
+  <div class="legend"><span><i style="background:var(--amph)"></i>Amphitheater</span><span><i style="background:var(--cer)"></i>Ceremony Garden</span><span><i style="background:var(--grove)"></i>The Grove</span><span><i style="background:var(--hope)"></i>The Hope Stage</span><span><i style="background:var(--well)"></i>The Wellness Stage</span></div>
 </header>
 <div class="tabs" role="tablist" id="tabs"></div>
 <div class="board"><div class="grid" id="grid"><div class="state">Loading the schedule…</div></div></div>
@@ -131,7 +136,7 @@ const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&g
 function mins(t){if(!t)return null;const m=String(t).match(/(\d{1,2})(?::(\d{2}))?(?::\d{2})?\s*([AP]M)?/i);if(!m)return null;
   let h=+m[1],mi=+(m[2]||0);const ap=(m[3]||'').toUpperCase();if(ap=='PM'&&h<12)h+=12;if(ap=='AM'&&h==12)h=0;let v=h*60+mi;if(v<4*60)v+=1440;return v;}
 function fmt(v,ampm=true){let h=Math.floor((v%1440)/60),mi=v%60;const ap=h>=12?'PM':'AM';h=h%12||12;return h+(mi?':'+String(mi).padStart(2,'0'):'')+(ampm?' '+ap:'');}
-function venue(s){s=(s||'').toLowerCase();if(s.startsWith('amph'))return['amph','Amphitheater'];if(s.startsWith('cer'))return['cer','Ceremony Garden'];if(s.includes('grove'))return['grove','The Grove'];return s?['custom',s.replace(/\b\w/g,c=>c.toUpperCase())]:['none','Venue TBD'];}
+function venue(s){s=(s||'').toLowerCase();if(s.startsWith('amph'))return['amph','Amphitheater'];if(s.startsWith('cer'))return['cer','Ceremony Garden'];if(s.includes('grove'))return['grove','The Grove'];if(s.includes('hope'))return['hope','The Hope Stage'];if(s.includes('wellness'))return['well','The Wellness Stage'];return s?['custom',s.replace(/\b\w/g,c=>c.toUpperCase())]:['none','Venue TBD'];}
 function parseCSV(text){const rows=[];let row=[],cell='',q=false;for(let i=0;i<text.length;i++){const c=text[i];
   if(q){if(c=='"'){if(text[i+1]=='"'){cell+='"';i++;}else q=false;}else cell+=c;}else if(c=='"')q=true;else if(c==','){row.push(cell);cell='';}
   else if(c=='\n'||c=='\r'){if(c=='\r'&&text[i+1]=='\n')i++;row.push(cell);rows.push(row);row=[];cell='';}else cell+=c;}
@@ -141,13 +146,13 @@ function parseCSV(text){const rows=[];let row=[],cell='',q=false;for(let i=0;i<t
   return rows.filter(r=>r.some(x=>x&&x.trim())).map(r=>{const o={};for(const k in K)o[k]=K[k]<0?'':(r[K[k]]||'').trim();return o;});}
 
 let cur=0,rows=[],editing=false,apiOK=false;
-const STAGES=['Amphitheater Stage','Ceremony Garden','The Grove',''];
+const STAGES=['Amphitheater Stage','Ceremony Garden','The Grove','The Hope Stage','The Wellness Stage',''];
 const DATES={Saturday:'2027-03-20',Sunday:'2027-03-21',Monday:'2027-03-22'};
 const kind=r=>(r.type||'').toLowerCase();
 const ed=(id,f,ph,val)=>editing?`<span data-f="${f}" data-id="${id}" data-ph="${ph}" contenteditable="true">${esc(val)}</span>`:esc(val);
 let toastT;function toast(m){const t=$('#toast');t.textContent=m;t.classList.add('show');clearTimeout(toastT);toastT=setTimeout(()=>t.classList.remove('show'),1500);}
 function setSt(t,err){const e=$('#savest');e.textContent=t;e.classList.toggle('err',!!err);}
-const BASE_STAGES=['Amphitheater Stage','Ceremony Garden','The Grove'];
+const BASE_STAGES=['Amphitheater Stage','Ceremony Garden','The Grove','The Hope Stage','The Wellness Stage'];
 function allStages(){const set=[...BASE_STAGES];rows.forEach(r=>{const st=(r.stage||'').trim();if(st&&!set.some(x=>x.toLowerCase()===st.toLowerCase()))set.push(st);});return set;}
 function venueSelect(e){const [vc]=venue(e.stage);const cur=(e.stage||'').trim();
   return `<select class="${vc}" data-stage="${e.id}" aria-label="Venue">`+
@@ -167,7 +172,7 @@ function render(){
     const an=rows.filter(r=>r.day===D.d&&kind(r)==='anchor');
     h+=`<div class="hd" data-day="${i}"><div class="dt">${D.date} · ${D.short}</div><h2>${esc(D.name)}</h2>${th?`<div class="th">${ed(th.id,'title','Day theme',th.title)}</div>`:''}${an.length?'<div class="an">'+an.map(a=>`<span>${esc(a.title)}${a.start?' · '+esc(fmt(mins(a.start))):''}</span>`).join('')+'</div>':''}</div>`;});
   slots.forEach(s=>{
-    h+=`<div class="tm">${s===9999?'No time':fmt(s)}</div>`;
+    h+=`<div class="tm">${s===9999?'No time':(editing?`<span data-slot="${s}" contenteditable="true" aria-label="Row time">${fmt(s)}</span><span class="tmh">move row</span>`:fmt(s))}</div>`;
     DAYS.forEach((D,i)=>{const evs=grid.filter(r=>r.day===D.d&&st(r)===s);
       h+=`<div class="cell" data-day="${i}">`+evs.map(e=>{const [vc,vn]=venue(e.stage);const t=kind(e);
         let title=e.title, who=e.who&&e.who!=='TBD'&&e.who!==e.title?e.who:'';
@@ -222,6 +227,20 @@ document.addEventListener('click',async e=>{
     try{const j=await apiPost({sheet:'schedule',action:'add',fields:f});rows.push({...f,id:j.id});setSt('Added');render();
       const el=document.querySelector(`[data-f="title"][data-id="${j.id}"]`);if(el){el.focus();}}catch(err){setSt('Could not add',true);}}
 });
+async function moveSlot(el){if(el.dataset.busy)return;const from=+el.dataset.slot;const raw=el.textContent.trim();const to=mins(raw);
+  if(to==null){toast('Use a time like 7:30 PM');el.textContent=fmt(from);return;}
+  if(to===from){el.textContent=fmt(from);return;}
+  const delta=to-from;const items=rows.filter(r=>!['theme','anchor'].includes(kind(r))&&mins(r.start)===from);
+  if(!items.length){render();return;}
+  el.dataset.busy='1';setSt('Moving '+items.length+' item'+(items.length>1?'s':'')+'…');let ok=0;
+  for(const r of items){const patch={start:fmt(to)};const e=mins(r.end);if(e!=null)patch.end=fmt(e+delta);
+    try{await apiPost({sheet:'schedule',action:'update',id:r.id,fields:patch});Object.assign(r,patch);ok++;}catch(err){}}
+  if(ok===items.length){setSt('Saved to the sheet');toast('Moved to '+fmt(to));}else{setSt('Moved '+ok+' of '+items.length+'. Check the sheet.',true);toast('Some items did not move');}
+  render();}
+document.addEventListener('focusout',e=>{const el=e.target;if(editing&&el.dataset&&el.dataset.slot!=null)moveSlot(el);});
+document.addEventListener('keydown',e=>{const el=e.target;if(!el.dataset||el.dataset.slot==null)return;
+  if(e.key==='Enter'){e.preventDefault();el.blur();}
+  if(e.key==='Escape'){el.textContent=fmt(+el.dataset.slot);el.blur();}});
 (async()=>{
   try{const j=await fetch(API_URL,{cache:'no-store'}).then(r=>r.json());rows=j.schedule||[];apiOK=true;$('#editToggle').style.display='';
     $('#updated').textContent='Live · '+new Date().toLocaleString('en-US',{month:'short',day:'numeric',hour:'numeric',minute:'2-digit'});render();}
